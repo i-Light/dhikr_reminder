@@ -22,7 +22,7 @@ dependencies:
 
   # State management: hand-written Riverpod providers, no codegen, matching
   # gratovo_toolbox (which this app's reminder code was lifted from).
-  flutter_riverpod: ^3.4.2
+  flutter_riverpod: ^3.5.0
 
   # The reminder card's mandala/frame-corner artwork.
   flutter_svg: ^2.2.1
