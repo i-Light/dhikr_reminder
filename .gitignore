@@ -66,3 +66,4 @@ android/play-service-account.json
 /server/dev.sqlite*
 /server/node_modules/
 /server/.wrangler/
+serve.*.txt

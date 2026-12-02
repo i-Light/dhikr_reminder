@@ -91,7 +91,8 @@ function Shell() {
   var u = W.useApp().ui;
   applyLook(u);
   return html`<div class="wb-shell">
-    <div class="wb-top" data-id="topbar" dir="ltr" data-cmt-ui="1"><span class="wb-title" data-id="wb-title">Dhikr workbench</span><${W.WbMenu} /></div>
+    <div class="wb-top" data-id="topbar" dir="ltr" data-cmt-ui="1">
+      <${W.WbMenu} /></div>
     <div class="wb-stage" data-id="stage">${u.route === "gallery" ? html`<${W.Gallery} />`
       : u.frame === "windows" ? html`<${W.WindowsFrame}><${W.Screen} /><//>`
       : html`<${W.PhoneFrame}><${W.Screen} /><//>`}</div>
